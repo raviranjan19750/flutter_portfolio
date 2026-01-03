@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "b69326171496ff7e18bf8187f1fa7c79",
+const RESOURCES = {"flutter_bootstrap.js": "fe6bc82080331d9f561c3aa85d751978",
 "version.json": "c420e205d8eac4ccea99913b4a50bfa7",
 "index.html": "fdb7c8049df1387eb41c1484912dc46b",
 "/": "fdb7c8049df1387eb41c1484912dc46b",
-"main.dart.js": "f542bde80810e731a88d3bcbe52b28d4",
+"main.dart.js": "d98ac79e980763ae56c16a954d872b3f",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
 "favicon.png": "5dcef449791fa27946b3d35ad8803796",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
@@ -27,7 +27,7 @@ const RESOURCES = {"flutter_bootstrap.js": "b69326171496ff7e18bf8187f1fa7c79",
 "assets/AssetManifest.bin": "6acc3a086e2a7d2d571188b618d6e5a7",
 "assets/fonts/MaterialIcons-Regular.otf": "a744bb94491e19a137a2e7e796dc6fb0",
 "assets/assets/resume/resume_2025.pdf": "fc4af5bd1d070e5fa0aee66fde5ef1f2",
-"favicon.svg": "9e53ddd48f1a47983e373e01e323ecfd",
+"favicon.svg": "57fc64bb80363e6a49da811b71ed58b4",
 "canvaskit/skwasm.js": "8060d46e9a4901ca9991edd3a26be4f0",
 "canvaskit/skwasm_heavy.js": "740d43a6b8240ef9e23eed8c48840da4",
 "canvaskit/skwasm.js.symbols": "3a4aadf4e8141f284bd524976b1d6bdc",
