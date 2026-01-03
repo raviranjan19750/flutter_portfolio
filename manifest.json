@@ -1,11 +1,11 @@
 {
-    "name": "flutter_portfolio",
-    "short_name": "flutter_portfolio",
+    "name": "Ravi Ranjan — Flutter Developer",
+    "short_name": "Ravi Ranjan",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0F172A",
+    "theme_color": "#06B6D4",
+    "description": "Flutter Developer Portfolio - 4+ years of experience building mobile apps in PropTech, Gaming, and FinTech industries.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
