@@ -2069,21 +2069,13 @@ Future<void> _launchURL(String url) async {
 
 Future<void> _downloadResume(BuildContext context) async {
   try {
-    // For web, open the PDF directly
-    const resumePath = '/assets/resume/resume_2025.pdf';
-    final uri = Uri.parse(resumePath);
-
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
-    } else {
-      // Fallback: try with full URL
-      final fullUri = Uri.parse('${Uri.base}assets/resume/resume_2025.pdf');
-      if (await canLaunchUrl(fullUri)) {
-        await launchUrl(fullUri, mode: LaunchMode.externalApplication);
-      } else {
-        throw Exception('Could not open resume');
-      }
-    }
+    // For GitHub Pages, construct the correct URL
+    // Assets are served from: base_url/assets/assets/resume/resume_2025.pdf
+    final baseUrl = Uri.base.toString();
+    final resumeUrl = '${baseUrl}assets/assets/resume/resume_2025.pdf';
+    final uri = Uri.parse(resumeUrl);
+    
+    await launchUrl(uri, mode: LaunchMode.externalApplication);
   } catch (e) {
     if (context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
